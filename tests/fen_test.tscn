@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c5j7fyq2w6a1t"]
+
+[ext_resource type="Script" path="res://tests/fen_test.gd" id="1_fen_test"]
+
+[node name="FenTest" type="Node" unique_id=848393943]
+script = ExtResource("1_fen_test")

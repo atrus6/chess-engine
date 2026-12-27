@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dqx1t7m4b8kfn"]
+
+[ext_resource type="Script" path="res://tests/perft_test.gd" id="1_perft_test"]
+
+[node name="PerftTest" type="Node"]
+script = ExtResource("1_perft_test")
